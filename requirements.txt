@@ -1,0 +1,12 @@
+spacy>=3.5
+transformers>=4.30
+datasets
+torch>=1.13
+sentencepiece
+nltk
+scikit-learn
+pandas
+tqdm
+flair
+rake-nltk
+pyyaml
